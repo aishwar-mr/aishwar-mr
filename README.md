@@ -1,6 +1,6 @@
 # Hi, I'm Aishwar 👋
 
-Final-year student with a minor in Data Science, building NLP and AI-agent
+final-year engineering undergrad with a minor in Data Science, building NLP and AI-agent
 projects in Python and TypeScript. Learning reinforcement learning and starting open-source contributions.
 
 ## Projects
