@@ -1,4 +1,4 @@
-# Hi, I'm Aishwar 👋
+# Hi, I'm Aishwar 👋 (Open to work)
 
 final-year engineering undergrad with a minor in Data Science, building NLP and AI-agent
 projects in Python and TypeScript. Learning reinforcement learning and starting open-source contributions.
